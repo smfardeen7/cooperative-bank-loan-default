@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+venv/
+.venv/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Build / cache
+.mplcache/
+.cache/
+
+# Data artifacts
+models/*.pth
+models/*.joblib
+models/*.npz
+data/raw/*.csv
+data/processed/*.csv
+reports/figures/*.png
+reports/figures/*.html
+reports/figures/*.csv
+
+# Notebook exports
+notebooks/*.executed.ipynb
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
