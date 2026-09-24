@@ -1,5 +1,11 @@
 # Cooperative Bank Loan Default Risk (End-to-End)
 
+![Source-derived architecture for Loan Default Research](docs/images/project-overview.png)
+
+**Implementation overview:** From reproducible synthetic data to explainable predictions. [Source map and scope](docs/PORTFOLIO.md).
+
+The public repository defaults to synthetic data. Research demonstration; no production lending deployment or decision system is claimed.
+
 This repository contains a full pipeline for **synthetic data generation**, **EDA**, **feature engineering**, **preprocessing + SMOTE**, **classical baselines**, a **PyTorch neural baseline**, **evaluation**, **explainability (SHAP/LIME/PDP)**, and a **Streamlit dashboard**.
 
 ## Quickstart
